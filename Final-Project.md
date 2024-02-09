@@ -1,0 +1,12 @@
+### Final Project Ideas
+
+- Simple renderer, but in Vulkan
+- Read .obj file and render it
+- Some more advanced lighting stuff (going through all types of lighting, dynamic and static, highly optimized)
+- Raytracing
+- Deferred rendering
+- Textures (bump, normal, baked light)
+- Animation?
+- Fog (linear, volumetric, etc.)
+- Toon Shader (fragment shaders, outline, hard shadows)
+- Hades (Generate 2D animation frames from 3D animation and put it in the engine and have 2D animations)
