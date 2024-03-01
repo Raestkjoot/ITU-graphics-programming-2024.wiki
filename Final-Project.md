@@ -17,3 +17,4 @@
 - Character Creation (Blendshapes)
 - Procedural walk animation
 - Water (still lake with reflection and transparency / wave ocean and a boat)
+- Destructible terrain (worms, either using pixels or polygons)
