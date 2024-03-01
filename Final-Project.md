@@ -1,6 +1,6 @@
 ### Final Project Ideas
 
-- Simple renderer, but in Vulkan
+- Simple renderer, but in Vulkan or DirectX
 - Read .obj file and render it
 - Some more advanced lighting stuff (going through all types of lighting, dynamic and static, highly optimized)
 - Raytracing
