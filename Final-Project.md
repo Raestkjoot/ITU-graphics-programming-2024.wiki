@@ -10,3 +10,5 @@
 - Fog (linear, volumetric, etc.)
 - Toon Shader (fragment shaders, outline, hard shadows)
 - Hades (Generate 2D animation frames from 3D animation and put it in the engine and have 2D animations)
+- Toon Shader and Lighting (combining the two topics)
+- Lighting for scenes with mixed 2D and 3D assets. (using normal maps)
