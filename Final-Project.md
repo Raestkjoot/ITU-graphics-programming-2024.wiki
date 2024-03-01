@@ -4,7 +4,7 @@
 - Read .obj file and render it
 - Some more advanced lighting stuff (going through all types of lighting, dynamic and static, highly optimized)
 - Raytracing
-- Deferred rendering (clustered rendering)
+- Deferred rendering (clustered rendering + transparency and anti-aliasing)
 - Textures (bump, normal, baked light)
 - Animation?
 - Fog (linear, volumetric, etc.)
