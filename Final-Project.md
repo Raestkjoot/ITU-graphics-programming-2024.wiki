@@ -4,7 +4,7 @@
 - Read .obj file and render it
 - Some more advanced lighting stuff (going through all types of lighting, dynamic and static, highly optimized)
 - Raytracing
-- Deferred rendering
+- Deferred rendering (clustered rendering)
 - Textures (bump, normal, baked light)
 - Animation?
 - Fog (linear, volumetric, etc.)
@@ -13,3 +13,7 @@
 - Toon Shader and Lighting (combining the two topics)
 - Lighting for scenes with mixed 2D and 3D assets. (using normal maps)
 - Study of Gunvalkyrie VFX
+- 2D vector graphics (n++)
+- Character Creation (Blendshapes)
+- Procedural walk animation
+- Water (still lake with reflection and transparency / wave ocean and a boat)
