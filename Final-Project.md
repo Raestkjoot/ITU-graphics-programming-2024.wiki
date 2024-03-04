@@ -1,7 +1,7 @@
 ### Final Project Ideas
 - [Clustered rendering](https://www.aortiz.me/2018/12/21/CG.html): deferred and forward+ rendering. Also, as much as time allows: lighting, transparency and anti-aliasing.
 - [Toon Shader](https://stylized.realtimerendering.com/#borderlands): lighting and shading, outline with Sobel operator, but adjustable line width, normal x camera angle and anti-aliasing or something. (maybe combining 2D and 3D?)
-- [Water](https://youtu.be/HDABWwwlSUE?si=c1sXPGOh2qDfkeYo): lake with Fresnel style reflection, transparency, some waves and maybe a boat.
+- [Water](https://youtu.be/HDABWwwlSUE?si=c1sXPGOh2qDfkeYo): lake with Fresnel style reflection, transparency, some waves and maybe a boat. Reflections: Screen-space, reflection probe, ray-tracing.
 - [Blood dripping](https://youtu.be/0lp3HD3RQOY?si=8m69KGNKf_n5b0R1): collision detection, surface dripping with decal texture and blood particles.
 - [Slicing meshes](https://youtu.be/YGDzRVwmTgM?si=kewROW5evBOuQhiG): collision detection and creating new geometry. Cool vfx effects if we have time.
 - [Model loading](https://learnopengl.com/Model-Loading/Assimp): Loading .obj files. Also, textures and maybe an editor with click-and-drag functionality.
