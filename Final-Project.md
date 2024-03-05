@@ -4,6 +4,8 @@
 - [Toon Shader](https://stylized.realtimerendering.com/#borderlands): lighting and shading, outline with Sobel operator, but adjustable line width, normal x camera angle and anti-aliasing or something. (maybe combining 2D and 3D?)
 - [Water](https://youtu.be/HDABWwwlSUE?si=c1sXPGOh2qDfkeYo): lake with Fresnel style reflection, transparency, some waves and maybe a boat. Reflections: Screen-space, reflection probe, ray-tracing.
 - [Model loading](https://learnopengl.com/Model-Loading/Assimp): Loading .obj files. Also, textures and maybe an editor with click-and-drag functionality.
+- [GI 1.0 by AMD](https://gpuopen.com/download/publications/GPUOpen2022_GI1_0.pdf): More advanced global illumination model that dynamically
+estimates global illumination without needing any content preprocessing. Can be applied to [NovusEngine](https://github.com/novusengine/Engine/tree/master)
 
 ### Final Project Ideas (Brainstorm)
 - [Blood dripping](https://youtu.be/0lp3HD3RQOY?si=8m69KGNKf_n5b0R1): collision detection, surface dripping with decal texture and blood particles.
@@ -19,7 +21,6 @@
 - [Volume Tiled Forward Shading](https://www.3dgep.com/volume-tiled-forward-shading/)
 - Textures (bump, normal, baked light)
 - Animation?
-- [GI 1.0 by AMD](https://gpuopen.com/download/publications/GPUOpen2022_GI1_0.pdf)
 - Probe based global illumination
 - [Light Propagation Volumes](https://ericpolman.com/2016/06/28/light-propagation-volumes/)
 - [Nanite?](https://advances.realtimerendering.com/s2021/Karis_Nanite_SIGGRAPH_Advances_2021_final.pdf)
