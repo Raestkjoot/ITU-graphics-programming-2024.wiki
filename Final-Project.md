@@ -1,21 +1,28 @@
 ### Final Project Ideas
-- [Clustered rendering](https://www.aortiz.me/2018/12/21/CG.html): deferred and forward+ rendering. Also, as much as time allows: lighting, transparency and anti-aliasing.
+- [Lighting](https://docs.unity3d.com/2020.1/Documentation/Manual/BestPracticeLightingPipelines.html): Direct lighting. First implement in OpenGL and gain basic understanding. Then optimize and apply to [NovusEngine](https://github.com/novusengine/Engine/tree/master) as much as we can.
+- Shadows: We can start with Casascaded Shadow Maps, then extend it to soft shadows, Variance Shadow Maps, Virtual Shadow Maps, and to the high tech approaches like [Virtual Shadow Maps](https://ktstephano.github.io/rendering/stratusgfx/svsm#introduction)
 - [Toon Shader](https://stylized.realtimerendering.com/#borderlands): lighting and shading, outline with Sobel operator, but adjustable line width, normal x camera angle and anti-aliasing or something. (maybe combining 2D and 3D?)
-- [Lighting](https://docs.unity3d.com/2020.1/Documentation/Manual/BestPracticeLightingPipelines.html): Global illumination (baked/dynamic lightmaps, irradiance volumes, light propagation volumes, baked/dynamic light probes, voxel-based GI, and distance field-based GI), dynamic direct lighting, shadows, etc.
 - [Water](https://youtu.be/HDABWwwlSUE?si=c1sXPGOh2qDfkeYo): lake with Fresnel style reflection, transparency, some waves and maybe a boat. Reflections: Screen-space, reflection probe, ray-tracing.
-- [Blood dripping](https://youtu.be/0lp3HD3RQOY?si=8m69KGNKf_n5b0R1): collision detection, surface dripping with decal texture and blood particles.
-- [Slicing meshes](https://youtu.be/YGDzRVwmTgM?si=kewROW5evBOuQhiG): collision detection and creating new geometry. Cool vfx effects if we have time.
 - [Model loading](https://learnopengl.com/Model-Loading/Assimp): Loading .obj files. Also, textures and maybe an editor with click-and-drag functionality.
 
 ### Final Project Ideas (Brainstorm)
-
+- [Blood dripping](https://youtu.be/0lp3HD3RQOY?si=8m69KGNKf_n5b0R1): collision detection, surface dripping with decal texture and blood particles.
+- [Slicing meshes](https://youtu.be/YGDzRVwmTgM?si=kewROW5evBOuQhiG): collision detection and creating new geometry. Cool vfx effects if we have time.
 - Simple renderer, but in Vulkan or DirectX
 - Read .obj file and render it
 - Some more advanced lighting stuff (going through all types of lighting, dynamic and static, highly optimized)
 - Raytracing
-- Deferred rendering (clustered rendering + transparency and anti-aliasing)
+- [Deferred rendering](https://learnopengl.com/Advanced-Lighting/Deferred-Shading): just basic deferred rendering. Has potential to be expanded on with lighting, transparency and anti-aliasing.
+- [Clustered rendering](https://www.aortiz.me/2018/12/21/CG.html): deferred and forward+ rendering. Also, as much as time allows: lighting, transparency and anti-aliasing.
+- [Visibility Buffer Rendering](http://filmicworlds.com/blog/visibility-buffer-rendering-with-material-graphs/): Like a more advanced version of deferred rendering that saves vertex IDs and pushes the material pass to the end
+- [Two-Pass Occlusion Culling](https://medium.com/@mil_kru/two-pass-occlusion-culling-4100edcad501): Optimizing occlusion culling, hierarchical z-buffer, GPU-driven occlusion technique using compute shaders, avoiding popping
+- [Volume Tiled Forward Shading](https://www.3dgep.com/volume-tiled-forward-shading/)
 - Textures (bump, normal, baked light)
 - Animation?
+- [GI 1.0 by AMD](https://gpuopen.com/download/publications/GPUOpen2022_GI1_0.pdf)
+- Probe based global illumination
+- [Light Propagation Volumes](https://ericpolman.com/2016/06/28/light-propagation-volumes/)
+- [Nanite?](https://advances.realtimerendering.com/s2021/Karis_Nanite_SIGGRAPH_Advances_2021_final.pdf)
 - Fog (linear, volumetric, etc.)
 - Toon Shader (fragment shaders, outline, hard shadows)
 - Hades (Generate 2D animation frames from 3D animation and put it in the engine and have 2D animations)
