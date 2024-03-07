@@ -1,11 +1,11 @@
 ### Final Project Ideas
-- [Lighting](https://docs.unity3d.com/2020.1/Documentation/Manual/BestPracticeLightingPipelines.html): Direct lighting. First implement in OpenGL and gain basic understanding. Then optimize and apply to [NovusEngine](https://github.com/novusengine/Engine/tree/master) as much as we can. Directional lights with optional bounding boxes/spheres for where to apply them.
+- [Lighting](https://docs.unity3d.com/2020.1/Documentation/Manual/BestPracticeLightingPipelines.html): Direct lighting. First implement in OpenGL and gain basic understanding. Then optimize and apply to [NovusEngine](https://github.com/novusengine/Engine/tree/master) as much as we can. Directional lights with optional bounding boxes/spheres for where to apply them (+ some kind of blending). Light binning against clusters. Where to apply lighting, should it be in material pass or in its own pass the material pass. Debug filters to show the tiles and color them based on how many lights are in them.
 - [Shadows](https://learnopengl.com/Guest-Articles/2021/CSM): We can start with Casascaded Shadow Maps, then extend it to soft shadows, Variance Shadow Maps, Virtual Shadow Maps, and to the high tech approaches like [Virtual Shadow Maps](https://ktstephano.github.io/rendering/stratusgfx/svsm#introduction). Here we can also try to apply it to [NovusEngine](https://github.com/novusengine/Engine/tree/master)
 - [Toon Shader](https://stylized.realtimerendering.com/#borderlands): lighting and shading, outline with Sobel operator, but adjustable line width, normal x camera angle and anti-aliasing or something. (maybe combining 2D and 3D?)
 - [Water](https://youtu.be/HDABWwwlSUE?si=c1sXPGOh2qDfkeYo): lake with Fresnel style reflection, transparency, some waves and maybe a boat. Reflections: Screen-space, reflection probe, ray-tracing.
 - [Model loading](https://learnopengl.com/Model-Loading/Assimp): Loading .obj files. Also, textures and maybe an editor with click-and-drag functionality.
 - [GI 1.0 by AMD](https://gpuopen.com/download/publications/GPUOpen2022_GI1_0.pdf): More advanced global illumination model that dynamically
-estimates global illumination without needing any content preprocessing. Can be applied to [NovusEngine](https://github.com/novusengine/Engine/tree/master)
+estimates global illumination without needing any content preprocessing. Can be applied to [NovusEngine](https://github.com/novusengine/Engine/tree/master). Don't know if my graphics card supports it though :p
 
 ### Final Project Ideas (Brainstorm)
 - [Blood dripping](https://youtu.be/0lp3HD3RQOY?si=8m69KGNKf_n5b0R1): collision detection, surface dripping with decal texture and blood particles.
